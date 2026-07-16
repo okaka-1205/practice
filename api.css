@@ -1,0 +1,18 @@
+body{
+    background:#a4b1b4
+}
+
+.button{
+ margin-bottom:10px;
+ justify-content:center;
+ padding: 3px;
+ display:inline-block;
+ color:#764ba2;
+ background:white;
+ border-radius:50px;
+ font-weight:bold;
+  transition:.3s;
+}
+.button:hover{
+    transform:scale(1.05);
+}
